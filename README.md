@@ -10,6 +10,7 @@
 
 [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2609.19966)
 [![Paper PDF](assets/badges/paper.svg)](https://arxiv.org/pdf/2609.19966)
+[![中文版](https://img.shields.io/badge/Paper-中文版-c0392b.svg)](paper/LAMP-zh.pdf)
 [![Checkpoints](assets/badges/checkpoints.svg)][checkpoints]
 
 Official repository for **LAMP**, short for **L**esion-Guided **A**daptive **M**ucosal Context **P**ropagation.

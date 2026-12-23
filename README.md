@@ -8,6 +8,7 @@
 <sup>2</sup> Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), UAE<br>
 <sup>3</sup> Case Western Reserve University, USA
 
+[![Project Page](assets/badges/project-page.svg)](https://wangtong627.github.io/LAMP/)
 [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2609.19966)
 [![Paper PDF](assets/badges/paper.svg)](https://arxiv.org/pdf/2609.19966)
 [![中文版](https://img.shields.io/badge/Paper-中文版-c0392b.svg)](paper/LAMP-zh.pdf)
